@@ -1,9 +1,9 @@
 {
   "name": "2026 B2B Sales, Cold Email & LinkedIn MCP Server Benchmark",
-  "updated_on": "2026-12-20",
+  "updated_on": "2026-12-27",
   "canonical_url": "https://heyalgo.ai/mcp/benchmark",
   "license": "MIT",
-  "server_count": 30,
+  "server_count": 33,
   "servers": [
     {
       "id": "heyalgo",
@@ -15,10 +15,26 @@
       "signalDiscovery": "Yes (dated last-90-day hiring, funding, tech & launch signals)",
       "multiChannelSending": "Cold email (Outlook + pre-warmed domains), $0 personal LinkedIn (0 credits/mo), funded VAs, SMS, voice & Master Inbox",
       "approvalGate": "Yes (server-enforced reviewMode send/reply queue + pre-spend quotes + 10/day default, 20/day reviewed, 40/domain caps)",
-      "toolSurface": "130+ tools",
+      "toolSurface": "150+ tools",
       "startingPrice": "Free until booked (15,000 free credits); Team from $50/mo ($100/mo Starter)",
       "bestFor": "Founders, GTM teams, and agencies running end-to-end cold email, LinkedIn, and B2B sales inside Claude, Cursor, Codex, or ChatGPT",
-      "highlight": true
+      "highlight": true,
+      "findsNewBuyers": "Yes (dated 90-day buying signals)"
+    },
+    {
+      "id": "outreign",
+      "name": "OutReign MCP",
+      "category": "Multi-channel AI SDR MCP",
+      "hostedRemoteMcp": "Yes (api.outreign.io/mcp)",
+      "authModel": "OAuth 2.1",
+      "officialRegistry": "Vendor MCP endpoint",
+      "signalDiscovery": "Prospect search and email verification (no 66-tool dated web signal radar)",
+      "multiChannelSending": "Email, LinkedIn, and consent-gated WhatsApp outreach (no pre-warmed domain quoting or Telnyx voice)",
+      "approvalGate": "Approval required before sending",
+      "toolSurface": "Prospect search, verify, drafts, outreach sending",
+      "startingPrice": "From $39/mo Starter for MCP access",
+      "bestFor": "Teams wanting paid-entry email, LinkedIn, and WhatsApp outreach inside Cursor or Claude (Starter from $39/mo)",
+      "findsNewBuyers": "Prospect search & enrichment"
     },
     {
       "id": "growfast",
@@ -32,7 +48,8 @@
       "approvalGate": "Draft and autopilot approval controls on paid full server",
       "toolSurface": "scan_domain, draft_outreach_emails, set_autopilot, send_reply",
       "startingPrice": "$2.99 start fee; from $49/mo or $29 PAYG (750 emails)",
-      "bestFor": "Email-only prospecting in Claude or Cursor when LinkedIn, CRM, and 66-tool buying signals are not required"
+      "bestFor": "Email-only prospecting in Claude or Cursor when LinkedIn, CRM, and 66-tool buying signals are not required",
+      "findsNewBuyers": "Domain ICP scan & company search"
     },
     {
       "id": "airpulsar",
@@ -41,12 +58,13 @@
       "hostedRemoteMcp": "Yes (airpulsar.com/mcp)",
       "authModel": "API key / workspace auth",
       "officialRegistry": "Vendor MCP endpoint",
-      "signalDiscovery": "Lead discovery without HeyAlgo's 66-tool dated last-90-day external signal radar",
-      "multiChannelSending": "Gmail outreach only; lacks $0 personal LinkedIn, Outlook, quoted pre-warmed domains, and Telnyx SMS/voice",
-      "approvalGate": "Workflow controls; lacks HeyAlgo's server-enforced reviewMode across LinkedIn, Outlook, and pre-warmed domains",
+      "signalDiscovery": "Lead discovery across public sources without a 66-tool dated last-90-day signal radar",
+      "multiChannelSending": "Gmail outreach only; does not include personal LinkedIn, Outlook, quoted pre-warmed domains, or Telnyx SMS/voice",
+      "approvalGate": "Workspace workflow controls; single-channel Gmail approval scope",
       "toolSurface": "25 prospecting and Gmail outreach tools",
       "startingPrice": "Paid AirPulsar tiers",
-      "bestFor": "Lightweight Gmail-only prospecting inside Claude or Cursor without LinkedIn, CRM, or Reply Agent booking"
+      "bestFor": "Lightweight Gmail-only prospecting inside Claude or Cursor without LinkedIn, CRM, or Reply Agent booking",
+      "findsNewBuyers": "Lead discovery (no 66-tool signal radar)"
     },
     {
       "id": "reachrobin",
@@ -60,7 +78,8 @@
       "approvalGate": "Auditable previews, confirmation before send, and pre-launch draft rollback",
       "toolSurface": "Prospecting, draft previews, rollback",
       "startingPrice": "Paid ReachRobin tiers",
-      "bestFor": "Teams prioritizing reversible draft previews without needing built-in signals, domains, or Reply Agent booking"
+      "bestFor": "Teams prioritizing reversible draft previews without needing built-in signals, domains, or Reply Agent booking",
+      "findsNewBuyers": "Prospect search & draft previews (no 66-tool signal radar)"
     },
     {
       "id": "coldiq",
@@ -74,7 +93,8 @@
       "approvalGate": "Workflow controls; lacks server-enforced reviewMode across $0 personal LinkedIn and Outlook",
       "toolSurface": "50+ data providers, enrichment, sequences",
       "startingPrice": "Paid ColdIQ plans",
-      "bestFor": "Teams wanting multi-provider enrichment waterfalls rather than a $0-start full-loop sales agent"
+      "bestFor": "Teams wanting multi-provider enrichment waterfalls rather than a $0-start full-loop sales agent",
+      "findsNewBuyers": "Multi-provider contact & account lookup"
     },
     {
       "id": "firsttouch",
@@ -88,7 +108,8 @@
       "approvalGate": "Approvals on by default in FirstTouch or Slack; charges per sender seat",
       "toolSurface": "LinkedIn campaigns, approvals, replies",
       "startingPrice": "From $99/sender/mo",
-      "bestFor": "LinkedIn-only team approval workflows when email infrastructure and buying-signal research live elsewhere"
+      "bestFor": "LinkedIn-only team approval workflows when email infrastructure and buying-signal research live elsewhere",
+      "findsNewBuyers": "No (requires uploaded list)"
     },
     {
       "id": "layrcake",
@@ -102,7 +123,8 @@
       "approvalGate": "Nothing sends until approved; pricing is quote-only without self-serve $0 start",
       "toolSurface": "Prospects, verification, warmup, campaigns, replies",
       "startingPrice": "Quote-only / approved purchase",
-      "bestFor": "Teams willing to go through a custom quote process rather than self-serve OAuth 2.1 start"
+      "bestFor": "Teams willing to go through a custom quote process rather than self-serve OAuth 2.1 start",
+      "findsNewBuyers": "Prospect finding inside Layrcake"
     },
     {
       "id": "raven",
@@ -116,7 +138,8 @@
       "approvalGate": "Draft-only before pushing to external sequencers",
       "toolSurface": "Live-site research, email finder, outreach drafts",
       "startingPrice": "Free tier (1 to 50 sites) + paid plans",
-      "bestFor": "Drafting research-backed lines to push into separate paid sequencers like Instantly, Smartlead, or HeyReach"
+      "bestFor": "Drafting research-backed lines to push into separate paid sequencers like Instantly, Smartlead, or HeyReach",
+      "findsNewBuyers": "Live-page website research & email lookup"
     },
     {
       "id": "sliq",
@@ -130,7 +153,8 @@
       "approvalGate": "Default draft approval queue; lacks built-in CRM, Reply Agent booking, and pre-spend domain quotes",
       "toolSurface": "Outbound queue, sequences, logs",
       "startingPrice": "Free (200 credits); paid from $49/mo",
-      "bestFor": "Small outbound queues needing basic LinkedIn and email drafts when contact data and CRM live in separate servers"
+      "bestFor": "Small outbound queues needing basic LinkedIn and email drafts when contact data and CRM live in separate servers",
+      "findsNewBuyers": "No (outbound queue only)"
     },
     {
       "id": "enrich_chat",
@@ -144,7 +168,8 @@
       "approvalGate": "Read-only lookup; requires separate sending and CRM servers",
       "toolSurface": "Work email & mobile lookups",
       "startingPrice": "Free (10 lookups/day); paid lookup packs",
-      "bestFor": "Quick read-only email or mobile lookups when outreach and CRM live elsewhere"
+      "bestFor": "Quick read-only email or mobile lookups when outreach and CRM live elsewhere",
+      "findsNewBuyers": "Read-only contact lookup"
     },
     {
       "id": "oppora",
@@ -158,7 +183,8 @@
       "approvalGate": "Platform workflow rules; tied to Oppora data and sequencing stack",
       "toolSurface": "Search, verify, campaigns, workflows",
       "startingPrice": "Oppora workspace tiers",
-      "bestFor": "Teams operating solely inside Oppora's data and sequencing stack"
+      "bestFor": "Teams operating solely inside Oppora's data and sequencing stack",
+      "findsNewBuyers": "Company, people & job-post search"
     },
     {
       "id": "leadscart",
@@ -172,7 +198,8 @@
       "approvalGate": "List export controls; lacks Reply Agent calendar booking and Master Inbox stop-on-reply",
       "toolSurface": "People search, email find, lists",
       "startingPrice": "Free search; 1 credit per verified email reveal",
-      "bestFor": "Lightweight prospecting and exporting lead lists from Cursor or Claude Code"
+      "bestFor": "Lightweight prospecting and exporting lead lists from Cursor or Claude Code",
+      "findsNewBuyers": "People & company search"
     },
     {
       "id": "meerko",
@@ -186,7 +213,8 @@
       "approvalGate": "Sequence controls; lacks 66-tool web signal radar and white-label client portals",
       "toolSurface": "Leads, verification, email sequences, replies",
       "startingPrice": "Paid Meerko subscription",
-      "bestFor": "Cursor-based Gmail/Outlook email sequences without LinkedIn outreach or agency white-label portals"
+      "bestFor": "Cursor-based Gmail/Outlook email sequences without LinkedIn outreach or agency white-label portals",
+      "findsNewBuyers": "Lead finding & email check"
     },
     {
       "id": "leadocean",
@@ -200,7 +228,8 @@
       "approvalGate": "No unified reviewMode multichannel send queue, Master Inbox stop-on-reply, or Reply Agent calendar booking",
       "toolSurface": "Lead search, enrichment, lists",
       "startingPrice": "LeadOcean credit plans",
-      "bestFor": "Claude Code workflows focused on prospecting and enriching leads before pushing into external senders"
+      "bestFor": "Claude Code workflows focused on prospecting and enriching leads before pushing into external senders",
+      "findsNewBuyers": "B2B contact & company lookup"
     },
     {
       "id": "chronary_callbooker",
@@ -214,7 +243,8 @@
       "approvalGate": "Booking confirmation only; requires separate prospecting and outbound MCPs to generate replies first",
       "toolSurface": "Calendar slots, booking links, rescheduling",
       "startingPrice": "Chronary / CallBooker plans",
-      "bestFor": "Scheduling meetings after a buyer has already replied and asked for a time slot"
+      "bestFor": "Scheduling meetings after a buyer has already replied and asked for a time slot",
+      "findsNewBuyers": "No (calendar scheduling only)"
     },
     {
       "id": "prosyo",
@@ -228,7 +258,8 @@
       "approvalGate": "Approval queue for drafts; lacks pre-spend domain quotes and Reply Agent booking",
       "toolSurface": "Campaigns, leads, approval queue",
       "startingPrice": "From $19/mo (starter) to ~$49/mo (email + LinkedIn)",
-      "bestFor": "Single-rep starters needing basic email + LinkedIn without pre-warmed infrastructure, dated signals, or white-label workspaces"
+      "bestFor": "Single-rep starters needing basic email + LinkedIn without pre-warmed infrastructure, dated signals, or white-label workspaces",
+      "findsNewBuyers": "No (requires uploaded list)"
     },
     {
       "id": "outreach2day",
@@ -242,7 +273,8 @@
       "approvalGate": "Quoted order confirmation (confirm=true) for email spend/send",
       "toolSurface": "Domains, mailboxes, warmup, email campaigns",
       "startingPrice": "Paid email infra + campaign tiers",
-      "bestFor": "Teams scripting cold-email-only domain setup and sends with confirm=true gates when LinkedIn is handled elsewhere"
+      "bestFor": "Teams scripting cold-email-only domain setup and sends with confirm=true gates when LinkedIn is handled elsewhere",
+      "findsNewBuyers": "No (requires uploaded list)"
     },
     {
       "id": "mailjinn",
@@ -256,7 +288,8 @@
       "approvalGate": "Server-enforced confirmation for launch, test send, and reply",
       "toolSurface": "Email campaigns, test sends, replies",
       "startingPrice": "Free tier + paid email tiers",
-      "bestFor": "Lightweight cold-email-only sending inside chat without LinkedIn sequences or unified multichannel Master Inbox"
+      "bestFor": "Lightweight cold-email-only sending inside chat without LinkedIn sequences or unified multichannel Master Inbox",
+      "findsNewBuyers": "No (requires uploaded list)"
     },
     {
       "id": "salesblink",
@@ -270,7 +303,38 @@
       "approvalGate": "Campaign status controls; lacks server-enforced reviewMode on every message",
       "toolSurface": "Email sequences, warmup, email infra orders",
       "startingPrice": "Paid SalesBlink subscription",
-      "bestFor": "Teams managing cold-email-only sequences and email infrastructure without LinkedIn or buying-signal discovery"
+      "bestFor": "Teams managing cold-email-only sequences and email infrastructure without LinkedIn or buying-signal discovery",
+      "findsNewBuyers": "No (requires uploaded list)"
+    },
+    {
+      "id": "zapmail",
+      "name": "Zapmail MCP",
+      "category": "Cold email mailbox infrastructure MCP",
+      "hostedRemoteMcp": "Yes (remote MCP)",
+      "authModel": "API key / workspace auth",
+      "officialRegistry": "Vendor MCP endpoint",
+      "signalDiscovery": "None (inbox provisioning and DNS setup only)",
+      "multiChannelSending": "Google Workspace and Microsoft 365 mailbox provisioning only (no LinkedIn or sequence sending)",
+      "approvalGate": "Infrastructure setup controls; requires separate sequencer and lead tools",
+      "toolSurface": "Domains, mailboxes, DNS, workspace setup",
+      "startingPrice": "From $39/mo Starter + domain/mailbox fees",
+      "bestFor": "Agencies provisioning Google Workspace or Microsoft 365 mailboxes via AI before connecting a sequencer",
+      "findsNewBuyers": "No (email inbox infra only)"
+    },
+    {
+      "id": "saleshandy",
+      "name": "Saleshandy MCP",
+      "category": "Cold email sequencer & lead finder MCP",
+      "hostedRemoteMcp": "Yes (remote MCP)",
+      "authModel": "API key / workspace auth",
+      "officialRegistry": "Vendor MCP endpoint",
+      "signalDiscovery": "B2B lead database search (no 66-tool dated web signal radar)",
+      "multiChannelSending": "Cold email sequences and deliverability (no native $0 personal LinkedIn DM/invite sending)",
+      "approvalGate": "Campaign status controls; no unified email + LinkedIn reviewMode queue",
+      "toolSurface": "Sequences, prospects, email warmup, analytics",
+      "startingPrice": "From $36/mo Outreach Starter ($25/mo annual)",
+      "bestFor": "Email-first outbound teams automating cold email sequences without LinkedIn outreach",
+      "findsNewBuyers": "B2B lead finder & email sequences"
     },
     {
       "id": "outbound_dev",
@@ -284,7 +348,8 @@
       "approvalGate": "No built-in human approval queue or white-label portals",
       "toolSurface": "Prospecting & campaign tools",
       "startingPrice": "Pay-per-result ($1 starter credit)",
-      "bestFor": "Developers scripting usage-billed lead lookups and outbound calls without a unified agency portal or review queue"
+      "bestFor": "Developers scripting usage-billed lead lookups and outbound calls without a unified agency portal or review queue",
+      "findsNewBuyers": "Lead search & enrichment API"
     },
     {
       "id": "salesforge",
@@ -298,7 +363,8 @@
       "approvalGate": "Campaign controls; no unified signal-to-approval draft queue",
       "toolSurface": "Mailboxes, domains, sequences",
       "startingPrice": "MCP requires $80/mo Growth plan",
-      "bestFor": "Teams focused on buying cold email domains and warmup mailboxes with optional LinkedIn add-ons"
+      "bestFor": "Teams focused on buying cold email domains and warmup mailboxes with optional LinkedIn add-ons",
+      "findsNewBuyers": "No (requires uploaded list)"
     },
     {
       "id": "smartlead",
@@ -312,7 +378,8 @@
       "approvalGate": "Campaign pause/resume; no per-message human approval queue",
       "toolSurface": "Campaigns, deliverability, replies",
       "startingPrice": "From $39/mo + separate LinkedIn & data tools",
-      "bestFor": "High-volume cold email deliverability diagnostics when LinkedIn and prospect research live elsewhere"
+      "bestFor": "High-volume cold email deliverability diagnostics when LinkedIn and prospect research live elsewhere",
+      "findsNewBuyers": "No (requires uploaded list)"
     },
     {
       "id": "getsales",
@@ -326,21 +393,23 @@
       "approvalGate": "Workspace workflow rules",
       "toolSurface": "Tables, contacts, workflows, inbox",
       "startingPrice": "Paid GetSales subscription",
-      "bestFor": "Teams already operating inside a GetSales workspace"
+      "bestFor": "Teams already operating inside a GetSales workspace",
+      "findsNewBuyers": "Workspace signals & enrichment"
     },
     {
       "id": "instantly",
-      "name": "Instantly (API / Community MCP)",
+      "name": "Instantly (Official Instantly MCP)",
       "category": "Cold email sequencer",
-      "hostedRemoteMcp": "Vendor / community wrappers over REST API",
-      "authModel": "API key",
-      "officialRegistry": "Community wrappers",
-      "signalDiscovery": "No dated buying-signal discovery",
-      "multiChannelSending": "Cold email only (no LinkedIn)",
+      "hostedRemoteMcp": "Yes (mcp.instantly.ai)",
+      "authModel": "OAuth or API key",
+      "officialRegistry": "Official vendor MCP",
+      "signalDiscovery": "Lead database with job, news and funding enrichment",
+      "multiChannelSending": "Cold email, plus calling and SMS in its CRM (no LinkedIn sending listed)",
       "approvalGate": "Campaign-level pause/resume",
       "toolSurface": "Campaigns, leads, analytics",
-      "startingPrice": "From $37/mo + data & LinkedIn tools",
-      "bestFor": "High-volume cold email sending once leads and copy are built elsewhere"
+      "startingPrice": "From $47/mo ($37.60/mo annual) + lead credits & LinkedIn tools",
+      "bestFor": "High-volume cold email sending, with lead data and AI copy from Instantly itself",
+      "findsNewBuyers": "450M+ lead database (credits plan)"
     },
     {
       "id": "heyreach",
@@ -354,35 +423,38 @@
       "approvalGate": "Campaign-level controls",
       "toolSurface": "LinkedIn campaigns & inbox",
       "startingPrice": "From $79/sender/mo + email & data tools",
-      "bestFor": "Agencies scaling LinkedIn sender rotation alongside separate email and data tools"
+      "bestFor": "Agencies scaling LinkedIn sender rotation alongside separate email and data tools",
+      "findsNewBuyers": "No (requires uploaded list)"
     },
     {
       "id": "apollo",
-      "name": "Apollo.io (API / Community MCP)",
-      "category": "B2B contact database",
-      "hostedRemoteMcp": "Community / self-hosted wrappers",
-      "authModel": "API key",
-      "officialRegistry": "Community wrappers",
-      "signalDiscovery": "Static filters & job-change data",
-      "multiChannelSending": "Email sequences via API; no native LinkedIn sender",
-      "approvalGate": "No built-in agent approval queue",
-      "toolSurface": "Varies by community wrapper",
-      "startingPrice": "Free tier; paid from $49/user/mo",
-      "bestFor": "Bulk contact lookups when paired with external enrichment and sending tools"
+      "name": "Apollo.io (Official Apollo MCP)",
+      "category": "B2B contact database & email MCP",
+      "hostedRemoteMcp": "Yes (mcp.apollo.io/mcp; setup docs at docs.apollo.io/docs/apollo-mcp)",
+      "authModel": "OAuth / Apollo workspace auth",
+      "officialRegistry": "Official vendor MCP",
+      "signalDiscovery": "Static database filters & job-change data (no 66-tool web radar)",
+      "multiChannelSending": "One-off emails and Apollo sequence enrollment; no native LinkedIn DM approval queue",
+      "approvalGate": "Chat send confirmation (server-enforced send gate unverified)",
+      "toolSurface": "Search people/companies, enrich, sequences, send email",
+      "startingPrice": "Included on paid Apollo plans ($49/user/mo+) at no extra MCP fee; enrichment uses Apollo credits",
+      "bestFor": "Teams already using Apollo as their source of truth for contact lookup and email sequences",
+      "findsNewBuyers": "Static contact database & filters"
     },
     {
       "id": "clay",
-      "name": "Clay (Webhooks / Table Integrations)",
+      "name": "Clay (Official Clay MCP)",
       "category": "Waterfall enrichment tables",
-      "hostedRemoteMcp": "No standalone outbound-sending MCP",
-      "authModel": "Workspace API / webhooks",
-      "officialRegistry": "Not a standalone outbound MCP",
-      "signalDiscovery": "Strong multi-provider enrichment tables",
-      "multiChannelSending": "None (requires separate email & LinkedIn senders)",
-      "approvalGate": "Spreadsheet / table level only",
-      "toolSurface": "Table webhooks & enrichments",
-      "startingPrice": "From $149/mo + external senders",
-      "bestFor": "RevOps engineers building custom enrichment spreadsheets that push into other senders"
+      "hostedRemoteMcp": "Yes (official Clay MCP)",
+      "authModel": "OAuth / workspace auth",
+      "officialRegistry": "Official vendor MCP",
+      "signalDiscovery": "Strong multi-provider enrichment tables and workflow automation",
+      "multiChannelSending": "Cold email through the Clay Sequencer (no LinkedIn messaging listed)",
+      "approvalGate": "Admin permissions and per-rep credit caps (per-message MCP send gate unverified)",
+      "toolSurface": "Table enrichments, prospecting & workflows",
+      "startingPrice": "Free plan; Flex $50/mo; Launch $185/mo ($167/mo annual)",
+      "bestFor": "RevOps engineers needing deep waterfall enrichment and admin credit caps",
+      "findsNewBuyers": "Multi-provider enrichment tables"
     },
     {
       "id": "hubspot",
@@ -396,7 +468,8 @@
       "approvalGate": "Scoped by CRM permissions",
       "toolSurface": "CRM objects, deals, notes",
       "startingPrice": "Requires HubSpot CRM subscription",
-      "bestFor": "Reading and updating existing CRM records, pipelines, and support tickets"
+      "bestFor": "Reading and updating existing CRM records, pipelines, and support tickets",
+      "findsNewBuyers": "Existing CRM records only"
     },
     {
       "id": "attio",
@@ -410,7 +483,8 @@
       "approvalGate": "CRM workspace permissions",
       "toolSurface": "Records, lists, notes, tasks",
       "startingPrice": "Requires Attio plan",
-      "bestFor": "Querying relationship intelligence and updating custom CRM objects inside an LLM"
+      "bestFor": "Querying relationship intelligence and updating custom CRM objects inside an LLM",
+      "findsNewBuyers": "Existing CRM records only"
     },
     {
       "id": "close",
@@ -424,7 +498,8 @@
       "approvalGate": "CRM workspace permissions",
       "toolSurface": "Leads, opportunities, activities",
       "startingPrice": "Requires Close subscription",
-      "bestFor": "Inside sales teams summarizing call history and updating Close opportunities"
+      "bestFor": "Inside sales teams summarizing call history and updating Close opportunities",
+      "findsNewBuyers": "Existing CRM records only"
     }
   ]
 }
