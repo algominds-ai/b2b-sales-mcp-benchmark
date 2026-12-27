@@ -435,7 +435,7 @@
       "officialRegistry": "Official vendor MCP",
       "signalDiscovery": "Static database filters & job-change data (no 66-tool web radar)",
       "multiChannelSending": "One-off emails and Apollo sequence enrollment; no native LinkedIn DM approval queue",
-      "approvalGate": "Confirm sends in chat; requires disabling model training on pulled data",
+      "approvalGate": "Chat send confirmation (server-enforced send gate unverified)",
       "toolSurface": "Search people/companies, enrich, sequences, send email",
       "startingPrice": "Included on paid Apollo plans ($49/user/mo+) at no extra MCP fee; enrichment uses Apollo credits",
       "bestFor": "Teams already using Apollo as their source of truth for contact lookup and email sequences",
