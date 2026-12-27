@@ -79,7 +79,7 @@
       "toolSurface": "Prospecting, draft previews, rollback",
       "startingPrice": "Paid ReachRobin tiers",
       "bestFor": "Teams prioritizing reversible draft previews without needing built-in signals, domains, or Reply Agent booking",
-      "findsNewBuyers": "No (requires uploaded list)"
+      "findsNewBuyers": "Prospect search & draft previews (no 66-tool signal radar)"
     },
     {
       "id": "coldiq",
@@ -430,7 +430,7 @@
       "id": "apollo",
       "name": "Apollo.io (Official Apollo MCP)",
       "category": "B2B contact database & email MCP",
-      "hostedRemoteMcp": "Yes (official Apollo MCP at docs.apollo.io/docs/apollo-mcp)",
+      "hostedRemoteMcp": "Yes (mcp.apollo.io/mcp; setup docs at docs.apollo.io/docs/apollo-mcp)",
       "authModel": "OAuth / Apollo workspace auth",
       "officialRegistry": "Official vendor MCP",
       "signalDiscovery": "Static database filters & job-change data (no 66-tool web radar)",
@@ -450,7 +450,7 @@
       "officialRegistry": "Official vendor MCP",
       "signalDiscovery": "Strong multi-provider enrichment tables and workflow automation",
       "multiChannelSending": "Cold email through the Clay Sequencer (no LinkedIn messaging listed)",
-      "approvalGate": "Admin controls and per-rep credit caps",
+      "approvalGate": "Admin permissions and per-rep credit caps (per-message MCP send gate unverified)",
       "toolSurface": "Table enrichments, prospecting & workflows",
       "startingPrice": "Free plan; Flex $50/mo; Launch $185/mo ($167/mo annual)",
       "bestFor": "RevOps engineers needing deep waterfall enrichment and admin credit caps",
